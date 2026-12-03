@@ -1,0 +1,26 @@
+{
+  "name": "5 Букв — Игра в слова",
+  "short_name": "5 Букв",
+  "description": "Тетрадная игра в слова из 5 букв для двоих и в одиночку.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#faf8f4",
+  "theme_color": "#faf8f4",
+  "lang": "ru",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'%3E%3Crect width='192' height='192' rx='42' fill='%2310b981'/%3E%3Ctext x='96' y='126' font-size='96' font-family='sans-serif' font-weight='800' text-anchor='middle' fill='white'%3E5%D0%91%3C/text%3E%3C/svg%3E",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect width='512' height='512' rx='112' fill='%2310b981'/%3E%3Ctext x='256' y='336' font-size='256' font-family='sans-serif' font-weight='800' text-anchor='middle' fill='white'%3E5%D0%91%3C/text%3E%3C/svg%3E",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
